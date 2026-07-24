@@ -117,14 +117,14 @@ function render() {
   if (state.removedSince) {
     els.toggleBtn.classList.add("removed");
     els.toggleIcon.textContent = "\u23F1\uFE0F";
-    els.toggleLabel.textContent = "Aligner wieder eingesetzt";
+    els.toggleLabel.textContent = "Aligner ausgezogen";
     els.toggleTimer.textContent =
       "Drau\u00DFen seit " + formatHMS(now - state.removedSince);
     els.statusValue.textContent = "Aligner sind drau\u00DFen";
   } else {
     els.toggleBtn.classList.remove("removed");
     els.toggleIcon.textContent = "\u{1F9B7}";
-    els.toggleLabel.textContent = "Aligner ausgezogen";
+    els.toggleLabel.textContent = "Aligner eingesetzt";
     els.toggleTimer.textContent = "";
     els.statusValue.textContent = "Aligner werden getragen";
   }
